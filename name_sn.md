@@ -1,0 +1,1 @@
+ssh登录到盒子上，然后获得所有的tunnel的vti，然后再通过http，返送请求获取etcd的值，获取对应的sn
